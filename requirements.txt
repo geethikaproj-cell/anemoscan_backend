@@ -1,0 +1,9 @@
+Flask>=3.1,<4
+Flask-SQLAlchemy>=3.1,<4
+Flask-Cors>=6,<7
+PyMySQL[rsa]>=1.1,<2
+requests>=2.32,<3
+Pillow>=11,<13
+cloudinary>=1.44,<2
+gunicorn>=23,<27
+reportlab>=4.2,<5

@@ -1,0 +1,7 @@
+[build]
+builder = "RAILPACK"
+
+[deploy]
+startCommand = "gunicorn anemoscan_app:app --bind 0.0.0.0:$PORT --threads 4 --timeout 90"
+healthcheckPath = "/health"
+restartPolicyType = "ON_FAILURE"
